@@ -1,0 +1,47 @@
+{
+  "name": "personal_website",
+  "version": "1.0.0",
+  "description": "Professional profile management platform designed to centralize user portfolios, career history, technical skills, projects, and professional social links through a scalable API architecture using Node.js, Prisma ORM, and PostgreSQL.",
+  "keywords": [
+    "profile",
+    "portfolio",
+    "backend",
+    "prisma",
+    "typescript",
+    "express"
+  ],
+  "homepage": "https://github.com/NamiMoreira/personal_website#readme",
+  "bugs": {
+    "url": "https://github.com/NamiMoreira/personal_website/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NamiMoreira/personal_website.git"
+  },
+  "license": "ISC",
+  "author": "Naomi Bruna Moreira",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "prisma": "^7.8.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.2"
+  }
+}
